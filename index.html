@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chinna Raja | ECE Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+    * {margin:0;padding:0;box-sizing:border-box;}
+    body {
+      font-family:'Poppins',sans-serif;
+      color:#fff;
+      scroll-behavior:smooth;
+      overflow-x:hidden;
+
+      /* 🔥 Final Background Image (ECE Related) */
+      background:url("https://tse2.mm.bing.net/th/id/OIP.dt0B6QKJsCNXsyRFR4vBCwHaEK?pid=Api&P=0&h=180") no-repeat center center fixed;
+      background-size:cover;
+    }
+
+    /* NAV */
+    header {
+      position:fixed;top:0;left:0;width:100%;
+      background:rgba(0,0,0,0.7);backdrop-filter:blur(6px);
+      display:flex;justify-content:space-between;align-items:center;
+      padding:1rem 3rem;z-index:1000;
+    }
+    header h1 {color:#39ff14;font-weight:700;}   /* NEON GREEN */
+    nav ul {list-style:none;display:flex;gap:2rem;}
+    nav ul li a {color:#fff;text-decoration:none;font-weight:500;transition:0.3s;}
+    nav ul li a:hover,nav ul li a.active {color:#39ff14;} /* NEON GREEN */
+
+    /* Sections */
+    section {
+      min-height:100vh;
+      padding:6rem 2rem;
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      text-align:center;
+      opacity:0;transform:translateY(50px);
+      transition:all 1s ease;
+      position:relative;
+    }
+    section::before {
+      content:"";position:absolute;top:0;left:0;width:100%;height:100%;
+      background:rgba(0,0,0,0.6);z-index:0;
+    }
+    section.show {opacity:1;transform:translateY(0);}
+    section h2,section p,section .two-col,section .skills-grid {position:relative;z-index:1;}
+    section h2 {font-size:2.5rem;color:#39ff14;margin-bottom:1rem;} /* NEON GREEN */
+    section p {max-width:850px;font-size:1.2rem;line-height:1.7;}
+
+    /* HERO */
+    #hero h1 {font-size:3rem;color:#39ff14;} /* NEON GREEN */
+    #hero p {font-size:1.3rem;margin-top:10px;}
+
+    /* Grid / Cards */
+    .two-col {display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:2rem;}
+    .card {
+      background:rgba(255,255,255,0.1);border-radius:14px;padding:1.5rem;text-align:left;
+      box-shadow:0 6px 16px rgba(0,0,0,0.3);transition:0.3s;color:#fff;
+    }
+    .card:hover {transform:translateY(-8px);}
+    .card h3 {color:#39ff14;margin-bottom:0.5rem;} /* NEON GREEN */
+
+    /* Skills */
+    .skills-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin-top:2rem;}
+    .skill-box {background:rgba(255,255,255,0.1);padding:1rem;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.3);}
+    .skill-box h3 {color:#39ff14;margin-bottom:0.3rem;} /* NEON GREEN */
+
+    footer {text-align:center;padding:1.5rem;background:#000;color:#fff;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Chinna Raja</h1>
+  <nav>
+    <ul>
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#internships">Internships</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="show">
+  <h1>Hello, I’m <span style="color:#39ff14;">Chinna Raja</span></h1>
+  <p>ECE Student | Embedded Systems | IoT | VLSI Learner</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am an Electronics and Communication Engineering student passionate about Embedded Systems, IoT, and VLSI Design. My goal is to innovate and contribute to advanced IC design, firmware development, and system integration.</p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Education</h2>
+  <div class="two-col">
+    <div class="card"><h3>B.E. Electronics and Communication Engineering</h3><p>P.S.R. Engineering College, Sivakasi (2022–2026)</p><p><b>CGPA:</b> 7.51/10</p></div>
+    <div class="card"><h3>Higher Secondary (HSC)</h3><p>Hindu Nadars Hr. Sec. School, Kadambur (2021–2022)</p><p><b>Percentage:</b> 61.83%</p></div>
+    <div class="card"><h3>Secondary (SSLC)</h3><p>R.C. Fathima High School, Kayathar (2020–2021)</p><p><b>Percentage:</b> 75.8%</p></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="two-col">
+    <div class="card"><h3>IoT Based Smart Gloves</h3><p>Smart glove with Arduino Nano & flex sensors to assist disabled individuals using LCD and voice output.</p></div>
+    <div class="card"><h3>Low Power VLSI Design</h3><p>Low-power VLSI model for medical devices to extend battery life in portable health monitoring systems.</p></div>
+  </div>
+</section>
+
+<!-- INTERNSHIPS -->
+<section id="internships">
+  <h2>Internships</h2>
+  <div class="two-col">
+    <div class="card"><h3>NSIC Technical Services Centre</h3><p><b>Role:</b> Intern (Jun 2024 – Jul 2024)</p><p>Worked on Embedded Systems, microcontrollers, ASIC & FPGA design flow, and real-time IoT applications.</p></div>
+    <div class="card"><h3>TARAS-System and Solutions</h3><p><b>Role:</b> Intern (Dec 2024 – May 2025)</p><p>RTL coding, simulation, synthesis, STA, and verification of digital logic modules like ALUs & FSMs.</p></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-box"><h3>Programming</h3><p>C, Verilog</p></div>
+    <div class="skill-box"><h3>Tools</h3><p>Vivado, Tanner EDA, Arduino IDE, IoT Platforms</p></div>
+    <div class="skill-box"><h3>Soft Skills</h3><p>Leadership, Teamwork, Problem Solving</p></div>
+    <div class="skill-box"><h3>Languages</h3><p>Tamil (R/W/S), English (R/W/S)</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p>📞 +91 63803 55468</p>
+  <p>📧 chinnarajar07@gmail.com</p>
+  <p>🌐 GitHub: github.com/chinnaraja07</p>
+  <p>🔗 LinkedIn: linkedin.com/in/chinnaraja07</p>
+</section>
+
+<footer>
+  © 2025 Chinna Raja | Electronics & Communication Portfolio
+</footer>
+
+<script>
+  // Scroll reveal
+  const sections=document.querySelectorAll("section");
+  window.addEventListener("scroll",()=>{
+    sections.forEach(sec=>{
+      const top=sec.getBoundingClientRect().top;
+      if(top<window.innerHeight-100){sec.classList.add("show");}
+    });
+  });
+
+  // Active nav link highlight
+  const navLinks=document.querySelectorAll("nav ul li a");
+  window.addEventListener("scroll",()=>{
+    let current="";
+    sections.forEach(sec=>{
+      const secTop=sec.offsetTop-120;
+      if(scrollY>=secTop){current=sec.getAttribute("id");}
+    });
+    navLinks.forEach(link=>{
+      link.classList.remove("active");
+      if(link.getAttribute("href")==="#"+current){link.classList.add("active");}
+    });
+  });
+</script>
+</body>
+</html>
